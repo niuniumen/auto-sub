@@ -1,51 +1,51 @@
 {
-  "ts": "2026-12-09T11:24:04Z",
-  "total": 1548,
-  "tcp_pass": 1157,
+  "ts": "2026-12-10T03:03:29Z",
+  "total": 1653,
+  "tcp_pass": 1224,
   "xray_tested": 360,
-  "alive": 37,
-  "final": 54,
-  "cost_sec": 101,
+  "alive": 136,
+  "final": 152,
+  "cost_sec": 111,
   "top10": [
     {
-      "lat": 117,
+      "lat": 68,
       "speed_MBs": 0.0
     },
     {
-      "lat": 121,
+      "lat": 70,
+      "speed_MBs": 0.97
+    },
+    {
+      "lat": 71,
       "speed_MBs": 0.0
     },
     {
-      "lat": 357,
-      "speed_MBs": 2.59
-    },
-    {
-      "lat": 495,
-      "speed_MBs": 1.17
-    },
-    {
-      "lat": 526,
-      "speed_MBs": 2.54
-    },
-    {
-      "lat": 577,
+      "lat": 72,
       "speed_MBs": 0.0
     },
     {
-      "lat": 616,
-      "speed_MBs": 0.6
+      "lat": 73,
+      "speed_MBs": 6.03
     },
     {
-      "lat": 621,
-      "speed_MBs": 0.53
+      "lat": 73,
+      "speed_MBs": 0.0
     },
     {
-      "lat": 650,
-      "speed_MBs": 0.99
+      "lat": 76,
+      "speed_MBs": 0.0
     },
     {
-      "lat": 652,
-      "speed_MBs": 1.04
+      "lat": 78,
+      "speed_MBs": 0.0
+    },
+    {
+      "lat": 79,
+      "speed_MBs": 0.97
+    },
+    {
+      "lat": 80,
+      "speed_MBs": 0.0
     }
   ]
 }
