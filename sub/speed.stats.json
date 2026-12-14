@@ -1,51 +1,51 @@
 {
-  "ts": "2026-12-13T21:38:31Z",
-  "total": 2005,
-  "tcp_pass": 1603,
+  "ts": "2026-12-14T14:07:54Z",
+  "total": 2120,
+  "tcp_pass": 1648,
   "xray_tested": 360,
-  "alive": 16,
-  "final": 34,
-  "cost_sec": 107,
+  "alive": 24,
+  "final": 41,
+  "cost_sec": 122,
   "top10": [
     {
-      "lat": 184,
-      "speed_MBs": 4.9
+      "lat": 133,
+      "speed_MBs": 4.57
     },
     {
-      "lat": 186,
-      "speed_MBs": 6.49
+      "lat": 174,
+      "speed_MBs": 5.33
     },
     {
-      "lat": 333,
-      "speed_MBs": 2.4
+      "lat": 297,
+      "speed_MBs": 2.2
     },
     {
-      "lat": 452,
-      "speed_MBs": 0.03
+      "lat": 358,
+      "speed_MBs": 2.15
     },
     {
-      "lat": 510,
-      "speed_MBs": 0.09
-    },
-    {
-      "lat": 563,
-      "speed_MBs": 0.01
-    },
-    {
-      "lat": 577,
-      "speed_MBs": 1.06
-    },
-    {
-      "lat": 729,
-      "speed_MBs": 0.03
-    },
-    {
-      "lat": 1575,
-      "speed_MBs": 0.17
-    },
-    {
-      "lat": 1695,
+      "lat": 481,
       "speed_MBs": 0.0
+    },
+    {
+      "lat": 535,
+      "speed_MBs": 0.0
+    },
+    {
+      "lat": 578,
+      "speed_MBs": 0.0
+    },
+    {
+      "lat": 579,
+      "speed_MBs": 0.0
+    },
+    {
+      "lat": 599,
+      "speed_MBs": 1.18
+    },
+    {
+      "lat": 630,
+      "speed_MBs": 0.05
     }
   ]
 }
