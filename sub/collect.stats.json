@@ -1,15 +1,15 @@
 {
-  "ts": "2026-12-19T05:13:14Z",
+  "ts": "2026-12-19T12:07:46Z",
   "sources_total": 8,
   "sources_ok": 8,
-  "unique_nodes": 3370,
+  "unique_nodes": 3716,
   "by_proto": {
-    "vless": 1925,
-    "trojan": 89,
-    "ss": 948,
+    "vless": 1991,
+    "trojan": 90,
+    "ss": 1206,
     "hy2": 81,
-    "hysteria2": 258,
-    "tuic": 5,
-    "socks": 64
+    "hysteria2": 285,
+    "tuic": 4,
+    "socks": 59
   }
 }
