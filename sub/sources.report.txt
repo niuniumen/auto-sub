@@ -1,8 +1,8 @@
-  370  https://raw.githubusercontent.com/free18/v2ray/main/v.txt  
-   24  https://raw.githubusercontent.com/qmqv/jd01/main/v201-1010.txt  
-    8  https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub  
-  659  https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt  
- 1425  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.txt  
-  926  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt  
-   17  https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/main/all  
+  289  https://raw.githubusercontent.com/free18/v2ray/main/v.txt  
+   27  https://raw.githubusercontent.com/qmqv/jd01/main/v201-1010.txt  
+    9  https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub  
+  629  https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt  
+ 1455  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.txt  
+  942  https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt  
+   13  https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/main/all  
     6  https://d.zrfme.com/vless-base64  
