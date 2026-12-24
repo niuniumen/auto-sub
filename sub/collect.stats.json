@@ -1,16 +1,16 @@
 {
-  "ts": "2026-12-24T13:53:24Z",
+  "ts": "2026-12-24T22:55:05Z",
   "sources_total": 8,
   "sources_ok": 8,
-  "unique_nodes": 3365,
+  "unique_nodes": 3402,
   "by_proto": {
-    "vless": 1613,
+    "vless": 1651,
     "vmess": 1,
-    "trojan": 70,
-    "ss": 1474,
-    "hy2": 60,
+    "trojan": 68,
+    "ss": 1486,
+    "hy2": 45,
     "hysteria2": 128,
     "tuic": 4,
-    "socks": 15
+    "socks": 19
   }
 }
