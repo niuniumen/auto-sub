@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-27T22:17:12Z",
-  "total": 3939,
-  "tcp_pass": 3508,
+  "ts": "2026-12-28T06:34:08Z",
+  "total": 3957,
+  "tcp_pass": 3510,
   "xray_tested": 360,
   "alive": 0,
-  "final": 12,
+  "final": 16,
   "cost_sec": 42,
   "top10": []
 }
